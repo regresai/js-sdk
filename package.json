@@ -1,0 +1,17 @@
+{
+  "name": "@regresai/sdk",
+  "version": "0.1.0",
+  "description": "Regres.ai SDK for spot auditing AI outputs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": ["regresai", "ai", "audit", "llm", "monitoring"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
